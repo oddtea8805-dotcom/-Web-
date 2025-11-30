@@ -132,12 +132,6 @@ Maxun can run locally with or without Docker:
 - ✨ **Self-Hostable** - Full control over your infrastructure
 - ✨ **Open Source** - Transparent and community-driven
 
----
-
-<p align="center">
-  <i>Start extracting web data in minutes, not days. No code required.</i>
-</p>
-
 ### Use Cases
 Maxun can be used for various use-cases, including lead generation, market research, content aggregation and more.
 View use-cases in detail here: https://www.maxun.dev/#usecases
